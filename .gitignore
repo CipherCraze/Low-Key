@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Local runtime files (defaults are created on first run)
+config.json
+config.json.tmp
+ducker.log*
+
+# Editor / tooling
+.vscode/
+.idea/
+.github/modernize/

@@ -1,0 +1,5 @@
+pycaw>=20240316
+comtypes>=1.2.0
+psutil>=5.9
+pystray>=0.19.5
+Pillow>=10.0
